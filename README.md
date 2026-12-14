@@ -49,7 +49,3 @@
 [52 项技法](skills/cinematic-lighting/references/techniques.md) · [形体与材质](skills/cinematic-lighting/references/form.md) · [23 部参考电影与 11 种题材](skills/cinematic-lighting/references/grade.md) · [镜头和模型写法](skills/cinematic-lighting/references/shots.md) · [剪辑与交付检查](skills/cinematic-lighting/references/review.md)
 
 Skill 提供创作规则、视觉参照和分镜组装工具。实际读取画布、出图、视频编辑与渲染依赖所用平台的能力。可灵、Seedance、万相等用作提示词写法示例。脚本只处理结构化文本，不传输素材或调用生成服务。
-
-## 参考与致谢
-
-学习参考了酷兔 AIGC 的 [24 种 AI 光影风格教程](https://xhslink.cn/o/8krmtqAy9Np)、配套操作文档和 cinematic-lighting 示例。此版本独立编写了使用指令、案例和工具，按教程顺序整理 24 个入口，保留 L01–L52 技法编号便于对照。图谱由程序渲染白模制作，未收录原附件、平台截图或电影画面。
