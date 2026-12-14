@@ -1,0 +1,4 @@
+interface:
+  display_name: "电影级光影设计"
+  short_description: "按剧本设计全片影调与分场布光，或保留原镜头表演重做光影与调色"
+  default_prompt: "请用 $cinematic-lighting 读取我的剧本，先给全片影调基准，再按场列出布光方案和转场时要保持的光线。"
